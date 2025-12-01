@@ -6,7 +6,7 @@ public class Main {
         int price = 15498; //Цена билета
         int rub = 20; // Кол-во рублей в 1 миле
 
-        int bonus = (int) (price/rub); //Формула расчета бонусных миль
+        int bonus = (int) (price / rub); //Формула расчета бонусных миль
 
         System.out.println(bonus);
     }
